@@ -1,6 +1,6 @@
 # Code Review Process 
 1. Assign the Issue/Ticket yourself 
-2. Create a new branch with the same name as the issue 
+2. Create a new branch with initials and issue name. _Example: mnasir_2_
 3. Checkout o the local branch for completing the assigned task/issue. 
 4. Write Tests for the code changes 
 5. Once the changes have been fully tested, push the changes 
