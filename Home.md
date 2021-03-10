@@ -38,14 +38,6 @@
 
 
 <h3 align="center">A website with full of books to be purchased.</h3>
-<p align="center" style="font-size:115%;">
-    <a href="#about">About</a> •
-    <a href="#features">Features</a> •
-    <a href="#contributing">Contributing </a> •
-    <a href="#wiki">Wiki</a> •
-    <a href="#license">License</a>
-</p>
-
 
 ## About
 Amazin online bookstore development is inspired from Amazon online bookstore. The is an Amazin online bookstore is developed in Java and utilizes the Spring Web MVC framework and JPA. The project integrates continuous integration and deployment with web application technologies.
