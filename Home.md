@@ -1,12 +1,9 @@
-# Welcome to the Amazin Online Bookstore wiki!
-
-Amazin online bookstore development is inspired from Amazon online bookstore. The is an Amazin online bookstore is developed in Java and utilizes the Spring Web MVC framework and JPA. The project integrates continuous integration and deployment with web application technologies.
 
 <h1 align="center">
   <br>
   <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/31/Enchanting_Table.gif/revision/latest/scale-to-width-down/150?cb=20191023233902" alt="Markdownify" width="200">
   <br>
-  Amazin Online  Bookstore
+  Welcome to the Amazin Online Bookstore wiki!
   <br>
 </h1>
 
@@ -51,6 +48,7 @@ Amazin online bookstore development is inspired from Amazon online bookstore. Th
 
 
 ## About
+Amazin online bookstore development is inspired from Amazon online bookstore. The is an Amazin online bookstore is developed in Java and utilizes the Spring Web MVC framework and JPA. The project integrates continuous integration and deployment with web application technologies.
 
 Our project aims to deliver a functioning bookstore, AmazinBookStore! Similar to early versions of Amazon, AmazinBookStore will allow publishers to sell their books on our online platform. Users will be able to log into our online service, make purchases on books that they desire, and, will be recommed further books to purchase, based on their previous buying-experience. 
 
